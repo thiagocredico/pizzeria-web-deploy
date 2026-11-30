@@ -273,15 +273,16 @@ Inicie o Docker Desktop e aguarde o engine ficar pronto. Depois, tente novamente
   reduzindo o conteúdo enviado ao Docker.
 - **Nginx/proxy reverso:** configurado entre `proxy` e `site`; ambos os arquivos
   de configuração passaram em `nginx -t`.
-- **CI:** workflow configurado para validar o Compose, construir, testar HTTP e
-  validar o Nginx; a execução remota depende da publicação no GitHub.
+- **CI:** workflow validou o Compose, construiu a imagem, testou HTTP e validou
+  os dois Nginx no runner remoto do
+  [GitHub Actions](https://github.com/thiagocredico/pizzeria-web-deploy/actions/runs/46321083286).
 - **Domínio local:** documentado para `pizzaria.test`; o arquivo `hosts` do
   computador não é alterado automaticamente.
 - **Funcionamento:** imagem construída e site conferido em
   `http://pizzaria.test`; a captura está incluída acima.
 
-A execução do workflow no runner do GitHub depende de um push, pull request ou
-execução manual no repositório.
+O workflow do GitHub Actions foi executado com sucesso no commit
+`a6969cdf3bb4596e8acfe3ab47b9efc51126842a`, no branch `main`.
 
 ## Autor
 

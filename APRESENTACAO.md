@@ -96,8 +96,8 @@ fora para manter o projeto dentro do escopo de simulação local.
 
 O workflow está em
 [.github/workflows/build-site.yml](.github/workflows/build-site.yml). A execução
-no runner remoto ainda depende de publicar os arquivos no GitHub; os testes
-equivalentes foram feitos localmente.
+no runner remoto foi concluída com sucesso no
+[GitHub Actions](https://github.com/thiagocredico/pizzeria-web-deploy/actions/runs/46321083286).
 
 ## 8. Por que fixar a imagem, usar healthchecks e limitar o contexto?
 
@@ -150,8 +150,8 @@ docker compose down
   arquivo `hosts`; não é um domínio público.
 - O workflow verifica build e funcionamento, mas não publica imagem nem faz
   deploy.
-- A execução remota do workflow ainda precisa ser confirmada depois que os
-  arquivos forem publicados no GitHub.
+- A execução remota do workflow foi confirmada; o deploy público continua fora
+  do escopo.
 
 ## 11. Arquivos para abrir durante a apresentação
 

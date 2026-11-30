@@ -98,12 +98,11 @@ simulado.
   nos dois serviços e limpeza dos contêineres via `trap`.
 - [x] Confirmar localmente build, HTTP com host header, healthchecks e ambos os
   testes `nginx -t`.
-- [ ] Publicar o workflow no GitHub e confirmar uma execução bem-sucedida no
-  runner remoto.
+- [x] Publicar o workflow no GitHub e confirmar uma execução bem-sucedida no
+  [runner remoto](https://github.com/thiagocredico/pizzeria-web-deploy/actions/runs/46321083286).
 
 **Aceite final:** o workflow aparece no repositório remoto e uma execução termina
-com sucesso. Esta etapa depende de autorização para publicar as alterações
-locais no branch `main`; nenhum push foi feito.
+com sucesso no commit `a6969cdf3bb4596e8acfe3ab47b9efc51126842a`.
 
 ## 6. Evidência do funcionamento
 
@@ -135,7 +134,7 @@ em relação aos objetivos e limites do projeto.
 | Dockerfile | [x] | [Dockerfile](Dockerfile), digest fixo e build local concluído. |
 | `docker-compose.yml` | [x] | [docker-compose.yml](docker-compose.yml), configuração e healthchecks validados. |
 | Nginx/proxy reverso | [x] | [nginx/default.conf](nginx/default.conf), `nginx -t` passou. |
-| CI/CD | [x] Configurado e testado localmente; [ ] execução remota | [Workflow](.github/workflows/build-site.yml); ainda não publicado no GitHub. |
+| CI/CD | [x] | [Workflow](.github/workflows/build-site.yml); [execução remota concluída com sucesso](https://github.com/thiagocredico/pizzeria-web-deploy/actions/runs/46321083286). |
 | Domínio simulado | [x] | `hosts` configurado; resolução e acesso HTTP confirmados. |
 | Print do site | [x] | [Captura da aplicação](docs/evidencias/pizzaria-local.png). |
 
@@ -146,7 +145,7 @@ em relação aos objetivos e limites do projeto.
 | Clareza e funcionalidade | 20% | Diagrama diferencia o fluxo web do fluxo CI; acesso local pelo domínio e pelo proxy foi validado. | [x] |
 | Uso correto do Docker | 20% | Imagem reproduzível; Compose usa rede privada, healthchecks e publica apenas o proxy. | [x] |
 | Configuração do servidor | 20% | Nginx recebe a requisição, encaminha para `site:80` e passa na validação de configuração. | [x] |
-| CI/CD | 20% | Workflow valida Compose, constrói a imagem, testa HTTP/Nginx e limpa os serviços; execução remota ainda precisa ser confirmada. | Parcial |
+| CI/CD | 20% | Workflow validou Compose, construiu a imagem, testou HTTP/Nginx e limpou os serviços; execução remota concluída com sucesso. | [x] |
 | Apresentação e justificativas | 20% | README explica cenário, decisões, execução e evidência com justificativas explícitas. | [x] |
 
 ## Registro de andamento
@@ -161,9 +160,9 @@ em relação aos objetivos e limites do projeto.
   HTTP 200.
 - **Evidência:** captura salva em `docs/evidencias/pizzaria-local.png` e
   referenciada no README.
-- **GitHub Actions remoto:** a consulta ao GitHub encontrou zero workflows no
-  repositório remoto. O arquivo do workflow ainda está apenas no workspace; não
-  houve publicação nem push.
-- **Próxima etapa:** publicar os artefatos do projeto sem incluir `Projeto2.md`
-  e confirmar uma execução remota do workflow. Nenhum push foi feito; a etapa
-  depende de autorização expressa.
+- **GitHub Actions remoto:** execução
+  [concluída com sucesso](https://github.com/thiagocredico/pizzeria-web-deploy/actions/runs/46321083286)
+  no commit `a6969cdf3bb4596e8acfe3ab47b9efc51126842a`.
+- **Publicação:** commit enviado ao branch `main`; `Projeto2.md` permaneceu
+  ignorado e fora do commit.
+- **Pendências:** nenhum item obrigatório da rubrica permanece pendente.
