@@ -1,24 +1,34 @@
-# Compiled class file
-*.class
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
 
-# Log file
+# Developer-specific Docker Compose overrides
+/docker-compose.override.yml
+/docker-compose.override.yaml
+
+# Local copy of the course rubric, not a project deliverable
+/Projeto2.md
+
+# Generated frontend dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Logs and temporary files
 *.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.swp
+*.swo
+*~
 
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

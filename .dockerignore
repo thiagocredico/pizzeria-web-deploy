@@ -1,0 +1,4 @@
+# The site image only needs its static website files.
+**
+!site/
+!site/**
